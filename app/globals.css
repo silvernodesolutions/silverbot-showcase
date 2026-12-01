@@ -145,7 +145,7 @@ form button[type="submit"]:hover {
 
 span[class*="text-purple-400"], span[class*="border-neutral-800"] {
   border-color: rgba(139, 92, 246, 0.4) !important;
-  box-shadow: 0 0 15px rgba(139, 92, 246, 0.2) !important;
+  box-shadow: 0 0 18px rgba(139, 92, 246, 0.35) !important;
   background-color: rgba(10, 10, 10, 0.8) !important;
 }
 
