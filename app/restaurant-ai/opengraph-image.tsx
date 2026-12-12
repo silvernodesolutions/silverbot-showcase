@@ -9,11 +9,11 @@ export const size = {
   height: 627,
 };
 
-export const contentType = "image/png";
+export const contentType = "image/jpeg";
 
 export default async function OpenGraphImage() {
   const burgerImage =
-    "https://showcase.silvernodesolutions.com/restaurant-ai.png";
+    "https://showcase.silvernodesolutions.com/restaurant-ai.jpeg";
 
   return new ImageResponse(
     (
