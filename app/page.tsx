@@ -65,6 +65,102 @@ export default function Home() {
         </div>
       </section>
 
+
+{/* ─── INTERACTIVE AI TRIALS SECTION ─── */}
+
+<section className="relative max-w-5xl mx-auto px-6 py-16 md:py-20 border-t border-neutral-900">
+
+  <div className="text-center max-w-2xl mx-auto mb-8">
+
+    <span className="inline-block px-4 py-1.5 mb-5 rounded-full text-xs font-semibold tracking-wide uppercase bg-neutral-900 border border-neutral-800 text-purple-400">
+      Interactive AI Experiences
+    </span>
+
+    <h2 className="text-3xl md:text-4xl font-bold text-white tracking-tight">
+      Experience AI in Action.
+    </h2>
+
+    <p className="text-neutral-400 mt-4 text-base leading-relaxed">
+      Explore our industry-specific AI agents and discover
+      how intelligent automation can transform your business.
+    </p>
+
+  </div>
+
+  <article className="max-w-2xl mx-auto p-6 md:p-8 rounded-2xl border border-neutral-800 bg-black/40 transition-all duration-300 hover:border-purple-500/40">
+
+    <div className="flex flex-col sm:flex-row items-center sm:items-start gap-5 text-center sm:text-left">
+
+      <div className="h-12 w-12 shrink-0 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400">
+
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="25"
+          height="25"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.7"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <rect x="3" y="8" width="18" height="13" rx="3" />
+          <path d="M12 8V3" />
+          <circle cx="12" cy="3" r="1" />
+          <path d="M8 13h.01M16 13h.01M9 17h6" />
+        </svg>
+
+      </div>
+
+      <div className="flex-1">
+
+        <h3 className="text-lg font-bold text-white">
+          Industry-Specific AI Agents
+        </h3>
+
+        <p className="text-neutral-400 text-sm leading-relaxed mt-2">
+          Real conversations. Real workflows. Interactive demos.
+          Explore how our AI solutions work in practical business
+          environments.
+        </p>
+
+      </div>
+
+    </div>
+
+    <a
+      href="/ai-trials"
+      className="mt-7 w-full flex items-center justify-center gap-3 px-6 py-4 bg-purple-600 hover:bg-purple-700 text-white font-bold rounded-xl transition duration-300 text-sm tracking-wide"
+    >
+      Explore Trial Bots
+
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="18"
+        height="18"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M5 12h14M12 5l7 7-7 7" />
+      </svg>
+
+    </a>
+
+    <p className="text-neutral-500 text-xs text-center mt-4">
+      Experience our solutions before deploying them.
+    </p>
+
+  </article>
+
+</section>
+
+      
       {/* ─── FEATURES & VALUE PROPOSITION ─── */}
       <section className="max-w-5xl mx-auto px-6 py-24 border-t border-neutral-900">
         <div className="text-center max-w-2xl mx-auto mb-16">
