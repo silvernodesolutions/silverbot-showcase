@@ -52,3 +52,68 @@
 }
 @media (max-width: 340px) { .features { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .cta { transition: none; } .cta:hover { transform: none; } }
+
+/* Override inherited global dark theme */
+
+.wrapper {
+    background: #f7f7f8 !important;
+    color: #171717 !important;
+    color-scheme: light;
+}
+
+.card {
+    background: #ffffff !important;
+    color: #171717 !important;
+}
+
+.card h1,
+.card h2,
+.card h3,
+.card p,
+.card li,
+.card span,
+.card footer {
+    color: #171717;
+}
+
+/* Main headline */
+
+.card .headline,
+.card .headline span {
+    color: #171717 !important;
+}
+
+.card .accent {
+    color: #128348 !important;
+}
+
+/* Features and icons */
+
+.card .features,
+.card .features li,
+.card .features span,
+.card .features svg {
+    color: #171717 !important;
+}
+
+/* Secondary text */
+
+.card .eyebrow,
+.card .brandDescription {
+    color: #626262 !important;
+}
+
+/* Buttons must retain white text */
+
+.card .cta,
+.card .cta * {
+    color: #ffffff !important;
+}
+
+/* Footer */
+
+.card .brand,
+.card .brandName,
+.card .availability {
+    color: #171717 !important;
+}
