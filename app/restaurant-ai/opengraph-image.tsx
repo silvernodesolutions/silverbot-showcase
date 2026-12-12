@@ -1,4 +1,9 @@
+
 import { ImageResponse } from "next/og";
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
+
+export const runtime = "nodejs";
 
 export const alt =
   "Restaurant AI — More Orders. Less Work. 24/7. | Silvernode Solutions";
@@ -11,8 +16,16 @@ export const size = {
 export const contentType = "image/png";
 
 export default async function OpenGraphImage() {
+
+  // Read the photograph directly from the project.
+  // No external HTTP requests or old deployment dependencies.
+
+  const imageBuffer = await readFile(
+    join(process.cwd(), "public", "restaurant-ai.png")
+  );
+
   const burgerImage =
-    "https://showcase.silvernodesolutions.com/restaurant-ai.png";
+    `data:image/png;base64,${imageBuffer.toString("base64")}`;
 
   return new ImageResponse(
     (
@@ -29,6 +42,7 @@ export default async function OpenGraphImage() {
         }}
       >
         {/* Main content */}
+
         <div
           style={{
             display: "flex",
@@ -39,6 +53,7 @@ export default async function OpenGraphImage() {
           }}
         >
           {/* Left text section */}
+
           <div
             style={{
               display: "flex",
@@ -112,7 +127,8 @@ export default async function OpenGraphImage() {
             </div>
           </div>
 
-          {/* Burger photograph */}
+          {/* Locally embedded burger photograph */}
+
           <img
             src={burgerImage}
             alt="Gourmet burger and fries"
@@ -121,11 +137,13 @@ export default async function OpenGraphImage() {
             style={{
               objectFit: "cover",
               borderRadius: 16,
+              flexShrink: 0,
             }}
           />
         </div>
 
         {/* Call to action */}
+
         <div
           style={{
             display: "flex",
