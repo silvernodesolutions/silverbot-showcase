@@ -9,7 +9,7 @@ export const size = {
   height: 627,
 };
 
-export const contentType = "image/jpeg";
+export const contentType = "image/png";
 
 export default async function OpenGraphImage() {
   const burgerImage =
