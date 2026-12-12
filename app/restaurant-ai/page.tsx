@@ -4,7 +4,7 @@ import styles from './restaurant-ai.module.css';
 
 const baseUrl = 'https://showcase.silvernodesolutions.com';
 const url = `${baseUrl}/restaurant-ai`;
-const image = `${url}/opengraph-image`;
+const image = `${url}/opengraph-image?v=2`;
 
 const title = 'More Orders. Less Work. 24/7. | Silvernode Solutions';
 
