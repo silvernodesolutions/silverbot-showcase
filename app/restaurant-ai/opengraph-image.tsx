@@ -11,9 +11,13 @@ export const size = {
 
 export const contentType = "image/png";
 
+export const dynamic = "force-dynamic";
+
 export default async function OpenGraphImage() {
   const burgerImage =
-    "https://showcase.silvernodesolutions.com/restaurant-ai.jpeg";
+    "https://showcase.silvernodesolutions.com/restaurant-ai.jpeg?v=2";
+
+
 
   return new ImageResponse(
     (
