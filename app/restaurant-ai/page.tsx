@@ -23,32 +23,30 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    type: 'website',
-    url,
-    title: 'More Orders. Less Work. 24/7.',
-    description:
-      'Your WhatsApp. Your Restaurant. Automated. Experience our interactive restaurant AI demo.',
-    siteName: 'Silvernode Solutions',
-    locale: 'en_US',
+  type: 'website',
+  url,
+  title: '',
+  description: '',
+  siteName: '',
+  locale: 'en_US',
 
-    images: [
-      {
-        url: image,
-        width: 1200,
-        height: 627,
-        type: 'image/png',
-        alt: 'Restaurant AI — More Orders. Less Work. 24/7. | Silvernode Solutions',
-      },
-    ],
-  },
+  images: [
+    {
+      url: image,
+      width: 1200,
+      height: 627,
+      type: 'image/png',
+      alt: 'Restaurant AI — Silvernode Solutions',
+    },
+  ],
+},
 
   twitter: {
-    card: 'summary_large_image',
-    title: 'More Orders. Less Work. 24/7.',
-    description:
-      'Your WhatsApp. Your Restaurant. Automated.',
-    images: [image],
-  },
+  card: 'summary_large_image',
+  title: '',
+  description: '',
+  images: [image],
+},
 };
 
 const features = [
