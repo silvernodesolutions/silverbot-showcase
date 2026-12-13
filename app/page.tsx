@@ -8,6 +8,31 @@ const N8nChat = dynamic(() => import("./N8nChat"), { ssr: false });
 export default function Home() {
   return (
     <main className="relative min-h-screen w-full bg-black text-white selection:bg-purple-500 selection:text-white overflow-x-hidden">
+
+      {/* ─── BACK TO MAIN WEBSITE ─── */}
+<a
+  href="https://silvernodesolutions.com"
+  className="absolute top-5 left-4 md:top-6 md:left-8 z-30 inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-neutral-900/70 border border-neutral-800 text-neutral-300 hover:text-white hover:border-purple-500/50 hover:bg-purple-500/10 backdrop-blur-sm transition-all duration-300 text-xs md:text-sm font-medium"
+>
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="16"
+    height="16"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="1.8"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    aria-hidden="true"
+    className="text-purple-400"
+  >
+    <path d="m12 19-7-7 7-7" />
+    <path d="M5 12h14" />
+  </svg>
+
+  Back to Main Website
+</a>
       
       {/* Visual background ambient lighting */}
      <div className="absolute top-[2%] left-[-45%] md:top-[-10%] md:left-[-10%] w-[520px] md:w-[600px] h-[520px] md:h-[600px] rounded-full bg-purple-900/25 md:bg-purple-900/15 blur-[120px] md:blur-[150px] pointer-events-none" />
