@@ -31,15 +31,15 @@ export const metadata: Metadata = {
     siteName: 'Silvernode Solutions',
     locale: 'en_US',
 
-   images: [
-  {
-    url: image,
-    width: 1200,
-    height: 627,
-    type: 'image/png',
-    alt: 'Restaurant AI — More Orders. Less Work. 24/7. | Silvernode Solutions',
-  },
-],
+    images: [
+      {
+        url: image,
+        width: 1200,
+        height: 627,
+        type: 'image/png',
+        alt: 'Restaurant AI — More Orders. Less Work. 24/7. | Silvernode Solutions',
+      },
+    ],
   },
 
   twitter: {
@@ -67,7 +67,7 @@ const paths = {
 
   bike: 'M8 17a4 4 0 1 1-8 0 4 4 0 0 1 8 0 M24 17a4 4 0 1 1-8 0 4 4 0 0 1 8 0 M4 17l6-10 5 10H4 M15 17l4-12h-4 M8 7h4',
 
-  language: 'M2 5h12 M8 2v3 M5 5c0 5 4 9 8 11 M11 5c0 5-4 9-9 12 M14 22l4-10 4 10 M16 18h4',
+  language: 'M2 5h12 M8 2v3 M5 5c0 5 4 9 8 11 M11 5c0 5-4 9-8 12 M14 22l4-10 4 10 M16 18h4',
 
   sparkles: 'M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5L12 2Z M20 2v4 M18 4h4',
 
