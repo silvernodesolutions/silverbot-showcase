@@ -81,10 +81,13 @@
 .card .headline,
 .card .headline span {
     color: #171717 !important;
+    -webkit-text-fill-color: #171717 !important;
+    text-shadow: none !important;
 }
 
-.card .accent {
+.card .headline .accent {
     color: #128348 !important;
+    -webkit-text-fill-color: #128348 !important;
 }
 
 /* Features and icons */
