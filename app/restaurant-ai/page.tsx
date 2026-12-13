@@ -31,14 +31,15 @@ export const metadata: Metadata = {
     siteName: 'Silvernode Solutions',
     locale: 'en_US',
 
-    images: [
-      {
-        url: image,
-        width: 1200,
-        height: 627,
-        alt: 'Restaurant AI — More Orders. Less Work. 24/7. | Silvernode Solutions',
-      },
-    ],
+   images: [
+  {
+    url: image,
+    width: 1200,
+    height: 627,
+    type: 'image/png',
+    alt: 'Restaurant AI — More Orders. Less Work. 24/7. | Silvernode Solutions',
+  },
+],
   },
 
   twitter: {
