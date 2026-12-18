@@ -13,7 +13,7 @@ export default function N8nChat() {
           chatSessionKey: "sessionId",
           initialMessages: [
             "Hello! 👋 I am SilverBot, an automated assistant. Feel free to learn about the benefits of automation and AI implementation. I can also provide a free quick assessment for your business. Please start below.",
-                      "Demos available - Order confirmation, Appointment booking, Restaurant Simulation"
+                      "Demos available - Order tracking, Appointment booking, Restaurant simulation"
           ],
           
           i18n: {
