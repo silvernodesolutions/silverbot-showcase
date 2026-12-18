@@ -44,7 +44,8 @@ export const metadata: Metadata = {
   },
 };
 
-// ─── AI TRIAL DIRECTORY ───
+
+ // ─── AI TRIAL DIRECTORY ───
 
 type Trial = {
   id: string;
@@ -55,7 +56,7 @@ type Trial = {
   edition: string;
   features: string[];
   demoUrl: string;
-  solutionUrl: string;
+  solutionUrl?: string;
 };
 
 const trials: Trial[] = [
@@ -87,7 +88,38 @@ const trials: Trial[] = [
 
     solutionUrl: "/restaurant-ai",
   },
+
+  
+{
+  id: "hvac-ai",
+
+  industry: "HVAC & Roofing",
+
+  name: "HVAC & Roofing AI",
+
+  description:
+    "Turn customer inquiries into qualified leads, estimate requests and scheduled appointments with an intelligent AI assistant.",
+
+  image: "/hvac-ai.png",
+
+  edition: "Northline HVAC & Roofing — Demo Business",
+
+  features: [
+    "Smart Lead Qualification",
+    "Estimate & Quote Requests",
+    "Appointment Scheduling",
+    "Inspection Bookings",
+    "24/7 Customer Support",
+    "Customizable Workflows",
+  ],
+
+  demoUrl:
+    "https://typebot.co/silvernode-solutions-northline-hvac-roofing-trial-ev7mhcg",
+
+  solutionUrl: "/hvac-ai",
+},
 ];
+
 
 // ─── WHATSAPP CONTACT ───
 
