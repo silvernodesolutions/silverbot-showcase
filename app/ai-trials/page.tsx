@@ -184,7 +184,7 @@ export default function AITrialsPage() {
 
       <section className="relative max-w-6xl mx-auto px-6 pb-20">
 
-        <div className="flex flex-wrap justify-center gap-6">
+        <div className="flex flex-col items-center gap-6">
 
           {trials.map((trial) => (
 
